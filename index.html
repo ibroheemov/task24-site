@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Task24 — to-do and day planner for Mac and iPhone</title>
+<meta name="description" content="Plan your day in a calm, colourful to-do app. Try everything free for 15 days, then pay once for Mac and iPhone. No subscription, no account.">
+<meta name="theme-color" content="#F7F5FC">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Task24 — to-do and day planner for Mac and iPhone">
+<meta property="og:description" content="Plan your day in a calm, colourful to-do app. Try everything free for 15 days, then pay once for Mac and iPhone. No subscription, no account.">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div style="background: #F7F5FC; font-family: Poppins, system-ui, sans-serif; color: #1F1D47; overflow: hidden">
+
+<!-- NAV -->
+<header class="lp-nav lp-wrap" style="height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<a href="#" aria-label="Task24 home" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #1F1D47">
+<img src="icon-192.png" alt="" width="40" height="40" style="flex: none; border-radius: 23%; filter: drop-shadow(0 3px 7px rgba(60,40,140,.25))">
+<span style="font-size: 24px; font-weight: 700; letter-spacing: -.02em">Task24</span>
+</a>
+<nav aria-label="Main" class="lp-navlinks" style="display: flex; align-items: center; gap: 32px; font-size: 15px; font-weight: 500">
+<a class="lp-link" href="#features">Features</a>
+<a class="lp-link" href="#devices">Devices</a>
+<a class="lp-link" href="#pricing">Pricing</a>
+<a class="lp-link" href="#faq">FAQ</a>
+</nav>
+<a class="lp-btn" href="#pricing" style="display: flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1F1D47; color: #FFFFFF; text-decoration: none; font-size: 14.5px; font-weight: 600">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+Try it free
+</a>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="lp-wrap" style="position: relative; padding-top: 48px; padding-bottom: 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<span style="align-self: flex-start; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: #4A2FC4; background: #EEE8FF; border-radius: 999px; padding: 7px 14px">
+<span style="width: 8px; height: 8px; border-radius: 50%; background: #7C60F2"></span>
+New · for Mac and iPhone
+</span>
+<h1 style="margin: 0; font-size: clamp(42px, 4.6vw, 64px); line-height: 1.04; font-weight: 800; letter-spacing: -.035em">Your day,<br><span style="background: linear-gradient(100deg, #1590C2 0%, #7C60F2 45%, #D83570 100%); -webkit-background-clip: text; background-clip: text; color: transparent">neatly stacked.</span></h1>
+<p style="margin: 0; max-width: 520px; font-size: 19px; line-height: 1.6; color: #4B4F73">Task24 turns the pile in your head into a tidy stack of cards. Plan today, focus on one thing at a time, and watch the stack shrink as you go.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px">
+<a class="lp-btn" href="https://apps.apple.com/app/id6846713301" style="display: flex; align-items: center; gap: 10px; height: 60px; padding: 0 30px; border-radius: 999px; background: linear-gradient(135deg, #D9477A, #B81E57); color: #FFFFFF; text-decoration: none; font-size: 17px; font-weight: 600; box-shadow: 0 18px 32px -14px rgba(184,30,87,.8)">
+<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+Get it on the App Store
+</a>
+<a class="lp-btn" href="#features" style="display: flex; align-items: center; gap: 8px; height: 60px; padding: 0 26px; border-radius: 999px; background: #FFFFFF; color: #1F1D47; text-decoration: none; font-size: 16px; font-weight: 600; box-shadow: 0 0 0 1.5px #E2DCF3">
+See what’s inside
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px; font-weight: 500; color: #5F6485">
+<span style="display: flex; align-items: center; gap: 7px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1FAE85" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>15 days free</span>
+<span style="display: flex; align-items: center; gap: 7px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1FAE85" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>Pay once, no subscription</span>
+<span style="display: flex; align-items: center; gap: 7px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1FAE85" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>Free iCloud sync</span>
+</div>
+</div>
+
+<!-- Hero illustration: the logo's card stack, made real -->
+<div class="lp-hero" aria-label="Three to-do cards are ticked off, then an iPhone shows Task24: Home, Today, a project and Upcoming" role="img" style="flex: 1 1 420px; position: relative; max-width: 520px; aspect-ratio: 1 / 1; margin: 0 auto">
+<div aria-hidden="true" style="position: absolute; inset: 4%; border-radius: 50%; background: radial-gradient(circle, #E6F7FD 0%, #E6F7FD 55%, rgba(230,247,253,0) 72%)"></div>
+<div aria-hidden="true" style="position: absolute; inset: 16%; border-radius: 50%; border: 2px dashed #CFE6F3"></div>
+
+<!-- Back card: blue -->
+<div class="lp-c1" aria-hidden="true" style="position: absolute; left: 10%; top: 14%; width: 80%; height: 24%; transform: rotate(-7deg); border-radius: 30px; background: linear-gradient(135deg, #8EE6FA, #1590C2); box-shadow: 0 24px 40px -22px rgba(21,144,194,.9); box-sizing: border-box; padding: 0 30px; display: flex; align-items: center; gap: 18px; color: #FFFFFF">
+<span style="position: absolute; inset: 10px; border-radius: 22px; border: 2px dashed rgba(255,255,255,.6)"></span>
+<span style="flex: none; width: 34px; height: 34px; border-radius: 50%; border: 3px solid rgba(255,255,255,.9); box-sizing: border-box"></span>
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 20px; font-weight: 600">Plan the week</span><span style="font-size: 13.5px; opacity: .9">Monday · 9:00 AM</span></span>
+</div>
+
+<!-- Middle card: orange -->
+<div class="lp-c2" aria-hidden="true" style="position: absolute; left: 7%; top: 37%; width: 86%; height: 25%; transform: rotate(-2deg); border-radius: 30px; background: linear-gradient(135deg, #FFD48A, #E5740F); box-shadow: 0 24px 40px -22px rgba(229,116,15,.9); box-sizing: border-box; padding: 0 30px; display: flex; align-items: center; gap: 18px; color: #FFFFFF">
+<span style="position: absolute; inset: 10px; border-radius: 22px; border: 2px dashed rgba(255,255,255,.6)"></span>
+<span style="flex: none; width: 34px; height: 34px; border-radius: 50%; border: 3px solid rgba(255,255,255,.9); box-sizing: border-box"></span>
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 20px; font-weight: 600; color: #4A2200">Water the plants</span><span style="font-size: 13.5px; color: #6B3300">This Evening · Home</span></span>
+</div>
+
+<!-- Front card: pink, done -->
+<div class="lp-c3" aria-hidden="true" style="position: absolute; left: 4%; top: 60%; width: 92%; height: 27%; transform: rotate(3deg); border-radius: 32px; background: linear-gradient(135deg, #FFA3C3, #D83570); box-shadow: 0 30px 50px -22px rgba(216,53,112,.9); box-sizing: border-box; padding: 0 32px; display: flex; align-items: center; gap: 18px; color: #FFFFFF">
+<span style="position: absolute; inset: 10px; border-radius: 24px; border: 2px dashed rgba(255,255,255,.6)"></span>
+<span class="lp-chk" style="flex: none; width: 40px; height: 40px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D83570" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+<span style="display: flex; flex-direction: column; gap: 2px"><span class="lp-strk" style="align-self: flex-start; font-size: 21px; font-weight: 600; background: linear-gradient(#FFFFFF, #FFFFFF) no-repeat 0 58% / 100% 2px">Launch the website</span><span style="font-size: 13.5px; opacity: .95">Done · just now</span></span>
+</div>
+
+<!-- iPhone: rises once the cards are done -->
+<div class="lp-phone" aria-hidden="true">
+<div class="lp-body">
+<i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+<u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u>
+<div class="lp-face"><div class="lp-glass">
+<img class="lp-shot lv-on" src="img/ios-home.jpg" width="600" height="1305" alt="">
+<img class="lp-shot" src="img/ios-today.jpg" width="600" height="1305" alt="">
+<img class="lp-shot" src="img/ios-project.jpg" width="600" height="1305" alt="">
+<img class="lp-shot" src="img/ios-upcoming.jpg" width="600" height="1305" alt="">
+</div></div>
+</div>
+</div>
+
+<!-- Floating chip: focus timer -->
+<div class="lp-f1" data-chip aria-hidden="true" style="position: absolute; right: -2%; top: 0%; display: flex; align-items: center; gap: 12px; padding: 12px 18px 12px 12px; border-radius: 22px; background: #FFFFFF; box-shadow: 0 20px 36px -18px rgba(60,40,140,.45); transform: rotate(4deg)">
+<svg width="46" height="46" viewBox="0 0 46 46"><circle cx="23" cy="23" r="19" fill="none" stroke="#FFE1D6" stroke-width="5"></circle><circle class="lp-hring" cx="23" cy="23" r="19" fill="none" stroke="#EE5A3C" stroke-width="5" stroke-linecap="round" stroke-dasharray="84 120" transform="rotate(-90 23 23)"></circle></svg>
+<span style="display: flex; flex-direction: column"><span style="font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums">17:42</span><span style="font-size: 12px; font-weight: 500; color: #5F6485">Focus session</span></span>
+</div>
+
+<!-- Floating chip: habit streak -->
+<div class="lp-f2" data-chip aria-hidden="true" style="position: absolute; left: -3%; bottom: 2%; display: flex; flex-direction: column; gap: 8px; padding: 14px 16px; border-radius: 22px; background: #1F1D47; color: #FFFFFF; box-shadow: 0 20px 36px -18px rgba(31,29,71,.6); transform: rotate(-4deg)">
+<span style="font-size: 12.5px; font-weight: 600; color: #C9C5E8">Read 20 pages</span>
+<span style="display: flex; gap: 5px"><span style="width: 16px; height: 16px; border-radius: 5px; background: #A8E37A"></span><span style="width: 16px; height: 16px; border-radius: 5px; background: #A8E37A"></span><span style="width: 16px; height: 16px; border-radius: 5px; background: #A8E37A"></span><span style="width: 16px; height: 16px; border-radius: 5px; background: #A8E37A"></span><span style="width: 16px; height: 16px; border-radius: 5px; background: #A8E37A"></span><span style="width: 16px; height: 16px; border-radius: 5px; background: #3A3866"></span><span style="width: 16px; height: 16px; border-radius: 5px; background: #3A3866"></span></span>
+</div>
+</div>
+</section>
+
+<!-- DONE RIBBON -->
+<div aria-label="Examples of finished to-dos" role="img" style="background: #1F1D47; transform: rotate(-1.5deg); margin: 0 -40px; padding: 22px 0; overflow: hidden">
+<div class="lp-track" aria-hidden="true" style="display: flex; width: max-content; white-space: nowrap; font-size: 19px; font-weight: 600; color: #C9C5E8">
+<div style="display: flex; gap: 36px; padding-right: 36px">
+<span style="display: flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFA3C3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><s>Reply to Anna</s></span>
+<span style="display: flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8EE6FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><s>Book the dentist</s></span>
+<span style="display: flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFD48A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><s>Draft Q1 plan</s></span>
+<span style="display: flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A8E37A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><s>Buy oat milk</s></span>
+<span style="display: flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C6B4FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><s>Send wireframes</s></span>
+<span style="display: flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFA3C3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><s>Call Mum</s></span>
+<span style="display: flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8EE6FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><s>Renew passport</s></span>
+</div>
+<div style="display: flex; gap: 36px; padding-right: 36px">
+<span style="display: flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFA3C3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><s>Reply to Anna</s></span>
+<span style="display: flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8EE6FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><s>Book the dentist</s></span>
+<span style="display: flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFD48A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><s>Draft Q1 plan</s></span>
+<span style="display: flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A8E37A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><s>Buy oat milk</s></span>
+<span style="display: flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C6B4FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><s>Send wireframes</s></span>
+<span style="display: flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFA3C3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><s>Call Mum</s></span>
+<span style="display: flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8EE6FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><s>Renew passport</s></span>
+</div>
+</div>
+</div>
+
+<!-- FEATURES BENTO -->
+<section id="features" class="lp-wrap" style="padding-top: 120px; padding-bottom: 120px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 680px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: .1em; color: #C2255C">FEATURES</span>
+<h2 style="margin: 0; font-size: clamp(36px, 4vw, 52px); line-height: 1.1; font-weight: 700; letter-spacing: -.025em">One app for the whole stack.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4B4F73">Plan your day in one calm place. Switch on a focus timer, habits and countdowns when you want them.</p>
+</div>
+
+<div class="lp-bento">
+
+<!-- Today -->
+<article class="lp-span2 lp-card" style="box-sizing: border-box; padding: 32px; border-radius: 32px; background: #FFFFFF; box-shadow: 0 24px 48px -32px rgba(60,40,140,.4); display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 48px; height: 48px; border-radius: 16px; background: linear-gradient(135deg, #FFD27A, #FF9A3C); display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 16px -6px rgba(255,154,60,.6)"><svg width="22" height="22" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg></span>
+<h3 style="margin: 0; font-size: 26px; font-weight: 700">Today, at a glance</h3>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #4B4F73">Everything due now, plus This Evening for later. Drag a task onto your schedule to block out the time.</p>
+</div>
+<div id="lv-today" style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 8px; padding: 16px; border-radius: 24px; background: #F7F5FC">
+<div class="lv-row" style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 16px; background: #FFFFFF">
+<button type="button" class="lv-box" style="--ring:#E8457A" aria-pressed="true" aria-label="Complete: Send wireframes to Anna"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline pathLength="1" points="20 6 9 17 4 12"></polyline></svg></button>
+<span class="lv-title"><span>Send wireframes to Anna</span></span>
+<span style="font-size: 12.5px; color: #5F6485">9:30</span>
+</div>
+<div class="lv-row" style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 16px; background: #FFFFFF">
+<button type="button" class="lv-box" style="--ring:#E8457A" aria-pressed="false" aria-label="Complete: Review onboarding flow"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline pathLength="1" points="20 6 9 17 4 12"></polyline></svg></button>
+<span class="lv-title"><span>Review onboarding flow</span></span>
+<span style="font-size: 12px; font-weight: 600; color: #B4235A; background: #FFE4EE; border-radius: 999px; padding: 3px 9px">Urgent</span>
+</div>
+<div class="lv-row" style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 16px; background: #FFFFFF">
+<button type="button" class="lv-box" style="--ring:#2B9FD8" aria-pressed="false" aria-label="Complete: Draft homepage copy"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline pathLength="1" points="20 6 9 17 4 12"></polyline></svg></button>
+<span class="lv-title"><span>Draft homepage copy</span></span>
+<span style="font-size: 12.5px; color: #5F6485">2:00</span>
+</div>
+<div style="display: flex; align-items: center; gap: 8px; padding: 8px 6px 2px; font-size: 13.5px; font-weight: 600; color: #4A2FC4">
+<svg width="15" height="15" viewBox="0 0 24 24" fill="#7C60F2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>This Evening · 2
+</div>
+</div>
+</article>
+
+<!-- Focus -->
+<article class="lp-card" style="box-sizing: border-box; padding: 32px; border-radius: 32px; background: linear-gradient(160deg, #FFA98A, #EE5A3C); color: #FFFFFF; box-shadow: 0 24px 48px -28px rgba(238,90,60,.8); display: flex; flex-direction: column; gap: 18px; align-items: flex-start">
+<button type="button" id="lv-timer" aria-label="Pause the demo timer" aria-pressed="false" style="align-self: center"><svg aria-hidden="true" width="132" height="132" viewBox="0 0 132 132"><circle cx="66" cy="66" r="56" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="12"></circle><circle id="lv-arc" cx="66" cy="66" r="56" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-dasharray="250 352" transform="rotate(-90 66 66)"></circle><text id="lv-time" x="66" y="74" text-anchor="middle" font-family="Poppins, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" style="font-variant-numeric: tabular-nums">17:42</text></svg><span class="lv-state" aria-hidden="true"></span></button>
+<h3 style="margin: 0; font-size: 24px; font-weight: 700">Focus timer <span class="lp-extra">Extra</span></h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #FFFFFF">Pick a task, start a Pomodoro, and let everything else wait. Your iPhone keeps count on the Lock Screen.</p>
+</article>
+
+<!-- Habits -->
+<article class="lp-card" style="box-sizing: border-box; padding: 32px; border-radius: 32px; background: #FFFFFF; box-shadow: 0 24px 48px -32px rgba(60,40,140,.4); display: flex; flex-direction: column; gap: 16px">
+<div id="lv-habits" role="group" aria-label="Demo habit, last 14 days" style="display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; padding: 16px; border-radius: 22px; background: #F2FBEC">
+<button type="button" class="lv-day" data-l="2" aria-label="Day 1" aria-pressed="true"></button><button type="button" class="lv-day" data-l="2" aria-label="Day 2" aria-pressed="true"></button><button type="button" class="lv-day" data-l="1" aria-label="Day 3" aria-pressed="true"></button><button type="button" class="lv-day" data-l="2" aria-label="Day 4" aria-pressed="true"></button><button type="button" class="lv-day" data-l="2" aria-label="Day 5" aria-pressed="true"></button><button type="button" class="lv-day" data-l="0" aria-label="Day 6" aria-pressed="false"></button><button type="button" class="lv-day" data-l="2" aria-label="Day 7" aria-pressed="true"></button>
+<button type="button" class="lv-day" data-l="2" aria-label="Day 8" aria-pressed="true"></button><button type="button" class="lv-day" data-l="1" aria-label="Day 9" aria-pressed="true"></button><button type="button" class="lv-day" data-l="2" aria-label="Day 10" aria-pressed="true"></button><button type="button" class="lv-day" data-l="2" aria-label="Day 11" aria-pressed="true"></button><button type="button" class="lv-day" data-l="2" aria-label="Day 12" aria-pressed="true"></button><button type="button" class="lv-day" data-l="2" aria-label="Day 13" aria-pressed="true"></button><button type="button" class="lv-day" data-l="0" aria-label="Day 14" aria-pressed="false"></button>
+</div>
+<h3 style="margin: 0; font-size: 24px; font-weight: 700">Habits that stick <span class="lp-extra">Extra</span></h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4B4F73">Small daily wins, tracked one square at a time.</p>
+<span id="lv-streak" aria-hidden="true">🔥 <b>6</b>-day streak</span>
+</article>
+
+<!-- Countdowns -->
+<article class="lp-card" style="box-sizing: border-box; padding: 32px; border-radius: 32px; background: linear-gradient(160deg, #C6B4FF, #6447E6); color: #FFFFFF; box-shadow: 0 24px 48px -28px rgba(100,71,230,.8); display: flex; flex-direction: column; gap: 16px">
+<div id="lv-count" aria-hidden="true" style="display: flex; align-items: baseline; gap: 10px">
+<span id="lv-num" style="display: inline-block; font-variant-numeric: tabular-nums; font-size: 96px; line-height: .9; font-weight: 800; letter-spacing: -.04em">12</span>
+<span style="font-size: 20px; font-weight: 600">days</span>
+</div>
+<span id="lv-event" aria-hidden="true" style="align-self: flex-start; font-size: 13px; font-weight: 600; color: #3A1FA8; background: rgba(255,255,255,.92); border-radius: 999px; padding: 5px 12px">until the trip to Lisbon</span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 700">Countdowns <span class="lp-extra">Extra</span></h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #FFFFFF">Keep the big dates in view, without cluttering today.</p>
+</article>
+
+<!-- Quick Entry -->
+<article class="lp-card" style="box-sizing: border-box; padding: 32px; border-radius: 32px; background: #FFFFFF; box-shadow: 0 24px 48px -32px rgba(60,40,140,.4); display: flex; flex-direction: column; gap: 16px">
+<div id="lv-quick" aria-hidden="true" style="display: flex; flex-direction: column; gap: 12px; padding: 16px; border-radius: 22px; background: #F7F5FC">
+<div style="display: flex; gap: 6px">
+<span class="lv-key" style="min-width: 40px; height: 36px; padding: 0 10px; box-sizing: border-box; border-radius: 9px; background: #FFFFFF; box-shadow: 0 2px 0 #D6CCF2; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 600">⌃</span>
+<span class="lv-key" style="min-width: 40px; height: 36px; padding: 0 14px; box-sizing: border-box; border-radius: 9px; background: #FFFFFF; box-shadow: 0 2px 0 #D6CCF2; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600">Space</span>
+<span id="lv-added"></span>
+</div>
+<div style="padding: 12px 14px; border-radius: 14px; background: #FFFFFF; font-size: 13.5px; line-height: 1.7; white-space: nowrap; overflow: hidden"><span id="lv-type">Call Mum <span style="color: #1590C2; font-weight: 600">tomorrow 6pm</span> <span style="color: #C2255C; font-weight: 600">#home</span></span></div>
+</div>
+<h3 style="margin: 0; font-size: 24px; font-weight: 700">Quick Entry</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4B4F73">On Mac, capture a thought from any app. Type naturally and Task24 fills in the date and tag.</p>
+</article>
+
+</div>
+</section>
+
+<!-- DARK: APP WINDOW -->
+<section style="background: #1F1D47; color: #FFFFFF; padding: 120px 0">
+<div class="lp-wrap" style="display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: .1em; color: #FFA3C3">MADE FOR MAC</span>
+<h2 style="margin: 0; font-size: clamp(36px, 4vw, 52px); line-height: 1.1; font-weight: 700; letter-spacing: -.025em">A place for everything.<br>And it feels like home.</h2>
+</div>
+<ul style="flex: 1 1 360px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; font-size: 16px; color: #DAD7F0">
+<li style="display: flex; gap: 12px"><span style="flex: none; color: #8EE6FA; font-weight: 700">⌘F</span>Quick Find jumps to any list or to-do.</li>
+<li style="display: flex; gap: 12px"><span style="flex: none; width: 24px; display: flex; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFD48A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"></rect><rect x="14" y="3" width="7" height="7" rx="2"></rect><rect x="3" y="14" width="18" height="7" rx="2"></rect></svg></span>Widgets, Siri and Shortcuts keep your day close.</li>
+<li style="display: flex; gap: 12px"><span style="flex: none; width: 24px; display: flex; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFA3C3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg></span>The Logbook keeps every win you’ve finished.</li>
+</ul>
+</div>
+
+<!-- MacBook with a screenshot of the app -->
+<figure class="lp-mac">
+<div class="lp-lid">
+<div class="lp-screen">
+<div class="lp-menubar" aria-hidden="true"><span><b>Task24</b><span>File</span><span>Edit</span><span>View</span><span>Items</span><span>Window</span><span>Help</span></span><span>Wed Dec 9&nbsp;&nbsp;3:15 PM</span></div>
+<span class="lp-notch" aria-hidden="true"></span>
+<div class="lp-appwin">
+<div class="lp-titlebar" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="lp-views">
+<img class="lv-on" src="img/mac-home.jpg" width="2200" height="1375" loading="lazy" alt="Task24 on Mac: the Home screen with four projects, what needs attention, the next to-dos and the coming days">
+<img src="img/mac-today.jpg" width="2200" height="1375" loading="lazy" alt="Task24 on Mac: the Today schedule with timed to-dos and calendar events" aria-hidden="true">
+<img src="img/mac-board.jpg" width="2200" height="1375" loading="lazy" alt="Task24 on Mac: a project as a board with columns for each heading" aria-hidden="true">
+<img src="img/mac-month.jpg" width="2200" height="1375" loading="lazy" alt="Task24 on Mac: Upcoming as a month calendar with multi-day work" aria-hidden="true">
+<img src="img/mac-focus.jpg" width="2200" height="1375" loading="lazy" alt="Task24 on Mac: the focus timer with today’s sessions and what is up next" aria-hidden="true">
+</div>
+</div>
+</div>
+</div>
+<div class="lp-base" aria-hidden="true"></div>
+<div class="lp-tabs" role="group" aria-label="Choose an app view">
+<button type="button" aria-pressed="true">Home</button>
+<button type="button" aria-pressed="false">Today</button>
+<button type="button" aria-pressed="false">Board</button>
+<button type="button" aria-pressed="false">Month</button>
+<button type="button" aria-pressed="false">Focus</button>
+</div>
+</figure>
+</div>
+</section>
+
+<!-- DEVICES -->
+<section id="devices" class="lp-wrap" style="padding-top: 120px; padding-bottom: 120px; display: flex; flex-direction: column; align-items: center; gap: 56px; text-align: center">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 640px; align-items: center">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: .1em; color: #C2255C">EVERYWHERE YOU ARE</span>
+<h2 style="margin: 0; font-size: clamp(36px, 4vw, 52px); line-height: 1.1; font-weight: 700; letter-spacing: -.025em">Add it on your Mac.<br>Tick it off on your iPhone.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4B4F73">Sync between your Mac and iPhone goes through your own iCloud, free.</p>
+</div>
+<div aria-label="Task24 on Mac and iPhone" role="img" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 40px">
+<!-- Mac -->
+<div aria-hidden="true" style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+<div style="width: 300px; height: 190px; box-sizing: border-box; border: 10px solid #1F1D47; border-radius: 16px 16px 4px 4px; background: #F7F5FC; display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: 0 30px">
+<span style="height: 30px; border-radius: 10px; background: linear-gradient(135deg, #8EE6FA, #1590C2); transform: rotate(-4deg)"></span>
+<span style="height: 30px; border-radius: 10px; background: linear-gradient(135deg, #FFD48A, #E5740F); transform: rotate(-1deg)"></span>
+<span style="position: relative; height: 32px; border-radius: 10px; background: linear-gradient(135deg, #FFA3C3, #D83570); transform: rotate(2deg)"><span class="lp-sync1" style="position: absolute; left: 6px; top: 50%; margin-top: -11px; width: 22px; height: 22px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#D83570" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span></span>
+</div>
+<span style="width: 340px; height: 12px; border-radius: 0 0 14px 14px; background: #34365C; margin-top: -14px"></span>
+<span style="font-size: 15px; font-weight: 600">Mac</span>
+</div>
+<!-- iPhone -->
+<div aria-hidden="true" style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+<div style="width: 92px; height: 180px; box-sizing: border-box; border: 7px solid #1F1D47; border-radius: 22px; background: #F7F5FC; display: flex; flex-direction: column; justify-content: center; gap: 6px; padding: 0 10px">
+<span style="height: 20px; border-radius: 7px; background: linear-gradient(135deg, #8EE6FA, #1590C2); transform: rotate(-4deg)"></span>
+<span style="height: 20px; border-radius: 7px; background: linear-gradient(135deg, #FFD48A, #E5740F); transform: rotate(-1deg)"></span>
+<span style="position: relative; height: 22px; border-radius: 7px; background: linear-gradient(135deg, #FFA3C3, #D83570); transform: rotate(2deg)"><span class="lp-sync2" style="position: absolute; left: 6px; top: 50%; margin-top: -7px; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="6" height="6" viewBox="0 0 24 24" fill="none" stroke="#D83570" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span></span>
+</div>
+<span style="font-size: 15px; font-weight: 600">iPhone</span>
+</div>
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="lp-wrap" style="padding-bottom: 120px">
+<div class="lp-pricebox" style="position: relative; overflow: hidden; border-radius: 40px; background: linear-gradient(160deg, #F1ECFF, #FFEFF5); box-shadow: 0 0 0 2px #E2D9FF; padding: 64px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 20px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: .1em; color: #4A2FC4">PRICING</span>
+<h2 style="margin: 0; font-size: clamp(36px, 4vw, 52px); line-height: 1.1; font-weight: 700; letter-spacing: -.025em">Try it for 15 days.<br>Then pay once.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4B4F73">No subscription, no monthly bill. One purchase unlocks the full app on your Mac and iPhone, with every future update.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 15.5px; font-weight: 500">
+<li style="display: flex; align-items: center; gap: 12px"><span style="flex: none; width: 32px; height: 32px; border-radius: 10px; background: #FFE4EE; color: #C2255C; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg></span>Unlimited to-dos, projects and areas</li>
+<li style="display: flex; align-items: center; gap: 12px"><span style="flex: none; width: 32px; height: 32px; border-radius: 10px; background: #EEE8FF; color: #6447E6; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg></span>Free iCloud sync between Mac and iPhone</li>
+<li style="display: flex; align-items: center; gap: 12px"><span style="flex: none; width: 32px; height: 32px; border-radius: 10px; background: #FFF1E3; color: #C25E00; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg></span>Quick Entry, widgets and Siri</li>
+<li style="display: flex; align-items: center; gap: 12px"><span style="flex: none; width: 32px; height: 32px; border-radius: 10px; background: #DDF6EC; color: #138A68; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"></path></svg></span>Every future update included</li>
+</ul>
+</div>
+<!-- Price card styled as the front card of the stack -->
+<div style="flex: 0 1 380px; margin: 0 auto; position: relative">
+<div class="lp-fanA" aria-hidden="true" style="position: absolute; inset: 0; border-radius: 32px; background: linear-gradient(135deg, #8EE6FA, #1590C2); transform: rotate(-6deg) translateY(-14px)"></div>
+<div class="lp-fanB" aria-hidden="true" style="position: absolute; inset: 0; border-radius: 32px; background: linear-gradient(135deg, #FFD48A, #E5740F); transform: rotate(-2.5deg) translateY(-6px)"></div>
+<div style="position: relative; border-radius: 32px; background: #FFFFFF; padding: 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 30px 50px -28px rgba(60,40,140,.55)">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: .06em; color: #4A2FC4">ONE-TIME PURCHASE</span>
+<span style="font-size: 56px; font-weight: 800; line-height: 1; letter-spacing: -.03em">$39.99</span>
+<span style="font-size: 14.5px; color: #4B4F73">Pay once for Mac and iPhone. Prices vary by region.</span>
+<a class="lp-btn" href="https://apps.apple.com/app/id6846713301" style="height: 58px; margin-top: 8px; border-radius: 999px; background: linear-gradient(135deg, #D9477A, #B81E57); color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 10px; box-shadow: 0 16px 28px -12px rgba(184,30,87,.8)">Start 15-day free trial</a>
+<span style="font-size: 13px; color: #5F6485; text-align: center">Family Sharing supported</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="lp-wrap" style="padding-bottom: 120px; display: flex; flex-wrap: wrap; gap: 48px">
+<h2 style="flex: 1 1 280px; margin: 0; font-size: clamp(32px, 3.4vw, 44px); line-height: 1.1; font-weight: 700; letter-spacing: -.025em">Good questions.</h2>
+<div style="flex: 2 1 520px; display: flex; flex-direction: column; gap: 12px">
+<details class="lp-q" open style="border-radius: 22px; background: #FFFFFF; padding: 22px 26px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 17px; font-weight: 600">Is Task24 a subscription?<span class="lp-plus" aria-hidden="true" style="flex: none; font-size: 24px; color: #C2255C">+</span></summary>
+<p style="margin: 12px 0 0; font-size: 15.5px; line-height: 1.6; color: #4B4F73">No. You try the full app free for 15 days, then pay once to keep it. Future updates are included.</p>
+</details>
+<details class="lp-q" style="border-radius: 22px; background: #FFFFFF; padding: 22px 26px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 17px; font-weight: 600">What happens when the trial ends?<span class="lp-plus" aria-hidden="true" style="flex: none; font-size: 24px; color: #C2255C">+</span></summary>
+<p style="margin: 12px 0 0; font-size: 15.5px; line-height: 1.6; color: #4B4F73">Your to-dos stay safe and you can still read them. You can export them at any time. Unlock the full version to keep adding and editing.</p>
+</details>
+<details class="lp-q" style="border-radius: 22px; background: #FFFFFF; padding: 22px 26px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 17px; font-weight: 600">Does it sync between my Mac and iPhone?<span class="lp-plus" aria-hidden="true" style="flex: none; font-size: 24px; color: #C2255C">+</span></summary>
+<p style="margin: 12px 0 0; font-size: 15.5px; line-height: 1.6; color: #4B4F73">Yes, and sync is free. Sign in to the same iCloud account on both and your lists follow you. No Task24 account is needed.</p>
+</details>
+<details class="lp-q" style="border-radius: 22px; background: #FFFFFF; padding: 22px 26px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 17px; font-weight: 600">Can my family use it?<span class="lp-plus" aria-hidden="true" style="flex: none; font-size: 24px; color: #C2255C">+</span></summary>
+<p style="margin: 12px 0 0; font-size: 15.5px; line-height: 1.6; color: #4B4F73">Yes. Task24 supports Family Sharing.</p>
+</details>
+</div>
+</section>
+
+</main>
+
+<!-- FINAL CTA + FOOTER -->
+<footer class="lp-foot" style="background: #1F1D47; color: #FFFFFF">
+<div class="lp-wrap" style="padding-top: 110px; padding-bottom: 48px; display: flex; flex-direction: column; align-items: center; gap: 28px; text-align: center">
+<img src="icon-192.png" alt="" width="96" height="96" style="flex: none; border-radius: 23%; filter: drop-shadow(0 14px 28px rgba(0,0,0,.35))">
+<h2 style="margin: 0; font-size: clamp(44px, 5.4vw, 72px); line-height: 1.05; font-weight: 800; letter-spacing: -.035em">Clear the stack.</h2>
+<p style="margin: 0; max-width: 520px; font-size: 18px; line-height: 1.6; color: #C9C5E8">Download Task24 and get your first card ticked off before your coffee cools.</p>
+<a class="lp-btn" href="https://apps.apple.com/app/id6846713301" style="display: flex; align-items: center; gap: 10px; height: 60px; padding: 0 32px; border-radius: 999px; background: linear-gradient(135deg, #D9477A, #B81E57); color: #FFFFFF; text-decoration: none; font-size: 17px; font-weight: 600; box-shadow: 0 18px 32px -14px rgba(0,0,0,.6)">
+<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+Get it on the App Store
+</a>
+<span style="font-size: 13.5px; color: #A9A5CC">15 days free · Requires macOS 14 or iOS 17</span>
+<div style="width: 100%; margin-top: 72px; padding-top: 28px; border-top: 1px solid #34325E; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 14px; color: #A9A5CC">
+<span>© 2026 Shohjahon Ibrohimov</span>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 24px">
+<a href="#features">Features</a>
+<a href="#pricing">Pricing</a>
+<a href="https://www.freeprivacypolicy.com/live/18b4f328-201e-4f2d-b5f6-0145bfd5779d">Privacy</a>
+</nav>
+</div>
+</div>
+</footer>
+
+</div>
+<script src="live.js" defer></script>
+</body>
+</html>
