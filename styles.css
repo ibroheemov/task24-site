@@ -189,3 +189,36 @@ html{scroll-behavior:smooth}
 @media (prefers-reduced-motion: reduce){.lp-c1,.lp-c2,.lp-c3{opacity:.55}}
 .lp-body i:nth-of-type(1){box-shadow:inset 0 0 0 .5cqw #DADAE4}
 .lp-body i:nth-of-type(2){box-shadow:inset 0 0 0 .4cqw #B0B0BC}
+/* ---- Plans in the price card ---- */
+.lp-plans{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.lp-plans li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-radius:18px;box-shadow:inset 0 0 0 1.5px #E2D9FF}
+.lp-plans li.lp-best{box-shadow:inset 0 0 0 2px #7C60F2;background:#F8F5FF}
+.lp-plans li>span{display:flex;flex-direction:column;gap:2px}
+.lp-plans b{font-size:16px;font-weight:600}
+.lp-plans small{font-size:12.5px;color:#5F6485}
+.lp-plans em{display:inline-block;font-style:normal;font-size:11px;font-weight:600;color:#8A4100;background:#FFE2BF;border-radius:999px;padding:2px 8px;margin-left:4px;white-space:nowrap}
+.lp-amount{align-items:flex-end;white-space:nowrap}
+.lp-plans .lp-amount b{font-size:19px;font-weight:700}
+@media (max-width: 900px){.lp-pricebox>div{min-width:0;flex-basis:100% !important}}
+/* ---- Privacy and support pages ---- */
+.doc{background:#F7F5FC;color:#1F1D47;font-family:Poppins,system-ui,sans-serif}
+.doc-nav{height:88px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.doc-brand{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:700;letter-spacing:-.02em;text-decoration:none;color:#1F1D47}
+.doc-brand img{border-radius:23%}
+.doc-nav nav{display:flex;gap:24px;font-size:15px;font-weight:500}
+.doc-nav nav a{color:#34365C;text-decoration:none}
+.doc-nav nav a:hover,.doc-nav nav a[aria-current]{color:#C2255C}
+.doc-main{max-width:760px;margin:0 auto;padding:40px 20px 96px;box-sizing:border-box;font-size:16px;line-height:1.7;color:#4B4F73}
+.doc-main h1{margin:0 0 12px;font-size:clamp(36px,5vw,52px);line-height:1.1;letter-spacing:-.03em;color:#1F1D47}
+.doc-main h2{margin:44px 0 10px;font-size:24px;line-height:1.3;letter-spacing:-.01em;color:#1F1D47;scroll-margin-top:20px}
+.doc-main h3{margin:24px 0 4px;font-size:17px;color:#1F1D47;scroll-margin-top:20px}
+.doc-main p{margin:0 0 12px}
+.doc-main ul,.doc-main ol{margin:0 0 12px;padding-left:22px}
+.doc-main li{margin-bottom:8px}
+.doc-main b{font-weight:600;color:#1F1D47}
+.doc-note{margin:28px 0 !important;padding:20px 24px;border-radius:22px;background:#EEE8FF;color:#34365C}
+.doc-foot{background:#1F1D47;color:#C9C5E8;font-size:14px}
+.doc-foot .lp-wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:28px;padding-bottom:28px}
+.doc-foot nav{display:flex;flex-wrap:wrap;gap:24px}
+@media (max-width: 480px){.doc-nav nav{gap:16px;font-size:14px}.doc-brand span{display:none}}
+@media (max-width: 600px){.lp-pricecard{padding:24px 16px !important}.lp-plans li{padding:12px}.lp-plans small{font-size:12px}}
