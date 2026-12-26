@@ -1,6 +1,6 @@
 /* Task24's service worker: keeps the app itself on the device so it opens without a connection, and answers notification buttons.
    `tools/offline.ts` fills in the two constants at build time. The to-dos are never here: they live in IndexedDB. */
-const VERSION = "c998199d9b35", FILES = ["./","./assets/index-B4V20-7T.css","./assets/index-BncCs8ls.js","./fonts/Poppins-Bold.ttf","./fonts/Poppins-Medium.ttf","./fonts/Poppins-OFL.txt","./fonts/Poppins-Regular.ttf","./fonts/Poppins-SemiBold.ttf","./icons/badge-96.png","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-64.png","./icons/maskable-192.png","./icons/maskable-512.png","./manifest.webmanifest"];
+const VERSION = "5eb61eabe09f", FILES = ["./","./assets/index-B4V20-7T.css","./assets/index-DeDfCqns.js","./fonts/Poppins-Bold.ttf","./fonts/Poppins-Medium.ttf","./fonts/Poppins-OFL.txt","./fonts/Poppins-Regular.ttf","./fonts/Poppins-SemiBold.ttf","./icons/badge-96.png","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-64.png","./icons/maskable-192.png","./icons/maskable-512.png","./manifest.webmanifest"];
 const CACHE = "task24-" + VERSION, here = (p) => new URL(p, self.registration.scope).href;
 
 self.addEventListener("install", (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(here(f), { cache: "reload" }))))));
