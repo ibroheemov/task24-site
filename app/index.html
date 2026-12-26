@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <title>Task24</title>
+    <meta name="description" content="A calm to-do app that works offline: Today, Upcoming, lists and folders, in your browser." />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="64x64" href="./icons/icon-64.png" />
+    <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+    <link rel="preload" href="./fonts/Poppins-Regular.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="./fonts/Poppins-SemiBold.ttf" as="font" type="font/ttf" crossorigin />
+    <script type="module" crossorigin src="./assets/index-BncCs8ls.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B4V20-7T.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Task24 needs JavaScript to run.</noscript>
+    <script>
+      // If the app's own script can't load (a half-finished update), fetch the page again once.
+      addEventListener("error", (e) => { if (e.target instanceof HTMLScriptElement && !sessionStorage.getItem("task24.retried")) { sessionStorage.setItem("task24.retried", "1"); location.reload(); } }, true);
+    </script>
+  </body>
+</html>
